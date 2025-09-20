@@ -1,0 +1,107 @@
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* For smooth page transitions */
+.page {
+    display: none;
+}
+.page.active {
+    display: block;
+}
+
+/* Custom shadow for top navigation */
+.shadow-top {
+    box-shadow: 0 -4px 6px -1px rgb(0 0 0 / 0.1), 0 -2px 4px -2px rgb(0 0 0 / 0.1);
+}
+
+/* Custom scrollbar for chat */
+.chat-container::-webkit-scrollbar {
+    width: 4px;
+}
+.chat-container::-webkit-scrollbar-thumb {
+    background-color: #4f46e5;
+    border-radius: 20px;
+}
+.chat-container::-webkit-scrollbar-track {
+    background-color: transparent;
+}
+
+/* Dark mode configuration */
+:root.dark {
+    color-scheme: dark;
+}
+
+/* Tailwind dark mode config */
+tailwind.config  {
+    darkMode: 'class',
+}
+
+.logo {
+  width: 60px;
+  height: 60px;
+}
+
+.dos-donts {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 20px;
+  background: #fdfdfd;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  text-align: left;
+  font-family: Arial, sans-serif;
+}
+
+.dos-donts h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 25px;
+  color: #1a73e8;
+}
+
+.dos-donts-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+}
+
+.dos, .donts {
+  flex: 1 1 45%;
+  background: #f4f7f9;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.dos h3 {
+  color: green;
+  margin-bottom: 15px;
+}
+
+.donts h3 {
+  color: red;
+  margin-bottom: 15px;
+}
+
+.dos ul, .donts ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.dos ul li::before {
+  content: "✔ ";
+  color: green;
+}
+
+.donts ul li::before {
+  content: "✖ ";
+  color: red;
+}
+
+.dos ul li, .donts ul li {
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
